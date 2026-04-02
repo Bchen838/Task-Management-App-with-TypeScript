@@ -15,29 +15,7 @@ React features like hooks, context, and routing.
 8. Validation and error handling
 
 ### Project Structure 
-src/
-  components/
-    TaskCard.tsx
-    LoginButton.tsx
-    LogoutButton.tsx
-    AuthNav.tsx
-
-  context/
-    TaskContext.ts
-    TaskProvider.tsx
-    useTask.tsx
-
-  models/
-    Task.model.ts
-
-  Pages/
-    Dashboard.tsx
-    CreateTask.tsx
-    TaskDetails.tsx
-    EditTask.tsx
-
-  App.tsx
-  main.tsx
+``` src/ components/ TaskCard.tsx LoginButton.tsx LogoutButton.tsx AuthNav.tsx context/ TaskContext.ts TaskProvider.tsx useTasks.ts models/ Task.model.ts pages/ Dashboard.tsx CreateTask.tsx TaskDetails.tsx EditTask.tsx App.tsx main.tsx ``` 
 
   #### Installation and Setup
   1. Clone the repository
