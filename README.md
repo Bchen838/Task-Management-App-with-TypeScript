@@ -15,29 +15,33 @@ React features like hooks, context, and routing.
 8. Validation and error handling
 
 ### Project Structure 
+## 📂 Project Structure
+
+```
 src/
-components/ # Reusable UI components
-TaskCard.tsx
-LoginButton.tsx
-LogoutButton.tsx
-AuthNav.tsx
+  components/        
+    TaskCard.tsx
+    LoginButton.tsx
+    LogoutButton.tsx
+    AuthNav.tsx
 
-context/ # Global state management (Context API)
-TaskContext.ts
-TaskProvider.tsx
-useTasks.ts
+  context/           
+    TaskContext.ts
+    TaskProvider.tsx
+    useTasks.ts
 
-models/ # TypeScript interfaces and data types
-Task.model.ts
+  models/            
+    Task.model.ts
 
-pages/ # Application pages (routes)
-Dashboard.tsx
-CreateTask.tsx
-TaskDetails.tsx
-EditTask.tsx
+  pages/             
+    Dashboard.tsx
+    CreateTask.tsx
+    TaskDetails.tsx
+    EditTask.tsx
 
-App.tsx # Main routing component
-main.tsx # Application entry point
+  App.tsx            
+  main.tsx           
+```
 
 ### Structure Explanation
 
